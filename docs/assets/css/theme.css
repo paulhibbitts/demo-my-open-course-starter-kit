@@ -1,0 +1,580 @@
+/* https://gwfh.mranftl.com/fonts/source-sans-3?subsets=latin */
+/* source-sans-3-regular - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Source Sans 3';
+  font-style: normal;
+  font-weight: 400;
+  src: url('../fonts/source-sans-3-v15-latin/source-sans-3-v15-latin-regular.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* source-sans-3-italic - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Source Sans 3';
+  font-style: italic;
+  font-weight: 400;
+  src: url('../fonts/source-sans-3-v15-latin/source-sans-3-v15-latin-italic.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* source-sans-3-600 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Source Sans 3';
+  font-style: normal;
+  font-weight: 600;
+  src: url('../fonts/source-sans-3-v15-latin/source-sans-3-v15-latin-600.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* source-sans-3-600italic - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Source Sans 3';
+  font-style: italic;
+  font-weight: 600;
+  src: url('../fonts/source-sans-3-v15-latin/source-sans-3-v15-latin-600italic.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* source-sans-3-700 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Source Sans 3';
+  font-style: normal;
+  font-weight: 700;
+  src: url('../fonts/source-sans-3-v15-latin/source-sans-3-v15-latin-700.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* source-sans-3-700italic - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Source Sans 3';
+  font-style: italic;
+  font-weight: 700;
+  src: url('../fonts/source-sans-3-v15-latin/source-sans-3-v15-latin-700italic.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+:root {
+  --font-family: "Source Sans 3", "Helvetica Neue", Arial, sans-serif;
+  --line-height: 1.4;
+  --font-size: 18px;
+  --font-weight: 400;
+  --content-max-width: 840px;
+  --heading-font-weight: 600;
+  --theme-color: #0374B5;
+  --link-color: #0374B5;
+  --link-color-hover: var(--link-color);
+  --link-underline-thickness: auto;
+  --link-underline-thickness-hover: var(--link-underline-thickness);
+  --blockquote-color: var(--color-text);
+  --blockquote-bg: var(--color-mono-1);
+  --docsifytabs-tab-color: var(--color-mono-max);
+  --scroll-padding-top: 10px;
+}
+
+body {
+  display: flex;
+  flex-wrap: wrap; 
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+.app-nav:not(:empty) ~ main .markdown-section {
+  padding-top: .25rem;
+}
+
+.active:is(:is(.app-nav-merged,.sidebar-nav) li)>a {
+  font-weight: bold;
+}
+
+.pagination-item a .pagination-item-label,
+.pagination-item a .pagination-item-subtitle,
+.pagination-item a .pagination-item-title {
+  opacity: 1 !important;
+  transition: all 0.2s;
+}
+
+.pagination-item {
+  color: var(--link-color);
+}
+
+.pagination-item-title {
+  font-size: 1.4em !important;
+}
+
+.markdown-section {
+  margin-top: 1.4rem;
+}
+
+/* With an empty navbar, the same top margin as with no navbar (docsify-v5-core.css hides the empty navbar).
+   "html" makes this win over docsify-v5-core.css's rule, which some setups load after this file */
+html body:has(.app-nav:empty) .markdown-section {
+  margin-top: 1.4rem;
+}
+
+.markdown-section blockquote {
+  overflow: visible;
+  margin: 1em 0;
+  padding: 1em;
+}
+
+.markdown-section ul {
+  list-style: square outside none;
+}
+
+.markdown-section blockquote ul {
+  list-style: none;
+  margin-top: 0.2em;
+}
+
+.markdown-section blockquote ul li {
+  margin: 2px 0;
+}
+
+.markdown-section blockquote ul li:before {
+  position: absolute;
+  content: "\2B29";
+  margin-left: -18px;
+}
+
+.markdown-section .button[class="button"] {
+  cursor: pointer !important;
+  color: #fff;   /* white in light and dark modes, on the theme colour */
+  height: auto !important;
+  display: inline-block !important;
+  padding: 10px !important;
+  font-family: system-ui, sans-serif !important;
+  line-height: 1.2rem !important;
+  background-color: var(--link-color);
+  text-decoration: none !important;
+  border: 1px solid var(--link-color);
+  border-radius: 0.25rem !important;
+}
+
+.markdown-section .button[class="button"]:focus {
+  outline: 2px solid var(--link-color);
+}
+
+.markdown-section a.button[class="button"] {
+  cursor: pointer;
+  color: #fff;
+  text-decoration: none !important;
+  outline: transparent !important;
+}
+
+.markdown-section .button-secondary {
+  cursor: pointer;
+  color: var(--link-color);
+  height: auto;
+  display: inline-block;
+  padding: 10px;
+  font-family: system-ui, sans-serif;
+  line-height: 1.2rem;
+  background-color: transparent;
+  text-decoration: none;
+  border: 1px solid var(--link-color) !important;
+  border-radius: 0.25rem;
+}
+
+.markdown-section a.button-secondary {
+  cursor: pointer;
+  color: var(--link-color);
+  text-decoration: none !important;
+}
+
+.markdown-section .button-rounded {
+  cursor: pointer;
+  color: #fff;
+  height: auto;
+  display: inline-block;
+  padding: 10px min(20px, 5%) 10px min(20px, 5%);
+  font-family: system-ui, sans-serif;
+  line-height: 1.2rem;
+  background-color: var(--link-color);
+  text-decoration: none;
+  border-radius: 1.2rem;
+}
+
+.markdown-section a.button-rounded {
+  cursor: pointer;
+  color: #fff;
+  text-decoration: none !important;
+}
+
+.markdown-section .button-secondary-rounded {
+  cursor: pointer;
+  color: var(--link-color);
+  height: auto;
+  display: inline-block;
+  padding: 10px min(20px, 5%) 10px min(20px, 5%);
+  font-family: system-ui, sans-serif;
+  line-height: 1.2rem;
+  background-color: transparent;
+  text-decoration: none;
+  border: 1px solid var(--link-color) !important;
+  border-radius: 1.4rem;
+}
+
+.markdown-section a.button-secondary-rounded {
+  cursor: pointer;
+  color: var(--link-color);
+  text-decoration: none !important;
+}
+
+.markdown-section .accordion {
+  margin-top: 1.05rem;
+  position: relative;
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  min-width: 0;
+  word-wrap: break-word;
+  background-clip: border-box;
+  border-top: 1px solid #cccccc;
+  border-right: 1px solid #cccccc;
+  border-left: 1px solid #cccccc;
+  border-radius: 0.15rem;
+}
+
+.markdown-section .accordion details {
+  padding: 0 1.25rem 1rem 1.25rem;
+  margin-bottom: 0;
+  border-bottom: 1px solid #cccccc;
+}
+
+.markdown-section summary {
+  cursor: pointer;
+  color: var(--link-color);
+  padding: 0;
+}
+
+.markdown-section summary h1,
+.markdown-section summary h2,
+.markdown-section summary h3 {
+  margin: 0;
+  display: inline-block;
+}
+
+.markdown-section a {
+  overflow-wrap: anywhere;
+}
+
+/* Links inside callouts (note, tip and the others): their tinted background is close to the link color, so the link
+   takes on a little of the text color – darker in light mode, lighter in dark mode – to stay readable (WCAG AA) */
+.markdown-section .callout a {
+  color: color-mix(in srgb, var(--link-color) 80%, var(--color-text));
+}
+
+/* Included to support earlier Markdown Schedule templates */
+.markdown-section h2 .fa-fw {
+  text-align: left;
+}
+
+.markdown-section figure,
+.markdown-section p,
+.markdown-section ol,
+.markdown-section ul {
+  margin: 0.75em 0em 0.5em 0em;
+}
+
+.markdown-section table,
+.markdown-section .mermaid {
+  margin-top: 0.75em;
+}
+
+.markdown-section li:not(:last-child) {
+  margin-bottom: .08em;
+}
+
+:is(.markdown-section ol,.markdown-section ul) :is(.markdown-section ol,.markdown-section ul) {
+  margin-top: .08em !important;
+}
+
+.markdown-section hr {
+  margin-top: 1.2rem;
+}
+
+:is(.markdown-section h6), :is(.markdown-section h6)+:not(h1,h2,h3,h4,h5) {
+  font-size: 1em;
+}
+
+.markdown-section h1 {
+  font-size: 1.65rem;
+  line-height: 1.9rem;
+  margin-top: .8rem;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+.markdown-section h2 {
+  font-size: 1.5rem;
+  line-height: 1.75rem;
+  margin-top: 0.7rem;
+  margin-bottom: 0;
+  padding-bottom: 0;
+  border-style: none;
+}
+
+.markdown-section h3 {
+  font-size: 1.35rem;
+  line-height: 1.65rem;
+  margin-top: 0.6rem;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+.markdown-section h4 {
+  font-size: 1.25rem;
+  line-height: 1.4rem;
+  margin-top: 0.5rem;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+.markdown-section h5 {
+  font-size: 1.15rem;
+  line-height: 1.3rem;
+  margin-top: 0.4rem;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+.markdown-section h6 {
+  font-size: 1.1rem;
+  line-height: 1.3rem;
+  margin-top: 0.3rem;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+.markdown-section blockquote hr {
+  margin: 1em 0;
+}
+
+.markdown-section blockquote h1 {
+  font-size: 1.45rem;
+  line-height: 1.8rem;
+  margin-top: 0.6rem;
+  margin-bottom: 0;
+  padding-top: 0;
+  padding-bottom: 0;
+}
+
+.markdown-section blockquote h2 {
+  font-size: 1.35rem;
+  line-height: 1.7rem;
+  margin-top: 0.5rem;
+  margin-bottom: 0;
+  padding-top: 0;
+  padding-bottom: 0;
+  border-style: none;
+}
+
+.markdown-section blockquote h3 {
+  font-size: 1.2rem;
+  line-height: 1.5rem;
+  margin-top: 0.4rem;
+  margin-bottom: 0;
+  padding-top: 0;
+  padding-bottom: 0;
+}
+
+.markdown-section blockquote h4 {
+  font-size: 1.15rem;
+  line-height: 1.3rem;
+  margin-top: 0.3rem;
+  margin-bottom: 0;
+  padding-top: 0;
+  padding-bottom: 0;
+}
+
+.markdown-section blockquote h5 {
+  font-size: 1.1rem;
+  line-height: 1.25rem;
+  margin-top: 0.2rem;
+  margin-bottom: 0;
+  padding-top: 0;
+  padding-bottom: 0;
+}
+
+.markdown-section blockquote h6 {
+  font-size: 1rem;
+  line-height: 1.1rem;
+  margin-top: 0.1rem;
+  margin-bottom: 0;
+  padding-top: 0;
+  padding-bottom: 0;
+}
+
+.markdown-section .edit-link {
+  display: inline-flex;
+  align-items: center;
+  vertical-align: bottom;
+}
+
+.markdown-section .edit-link .emoji {
+  margin-right: 2px;
+}
+
+body .app-nav a {
+  text-decoration: none;
+}
+
+body .docsify-pagination-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  overflow: hidden;
+  margin: 3em 0 1em;
+  border-top: 0px solid rgba(0, 0, 0, 0.07);
+}
+
+@media only screen and (max-width: 480px) {
+  .markdown-section h1 {
+    font-size: 1.45rem;
+    line-height: 1.8rem;
+  }
+
+  .markdown-section h2 {
+    font-size: 1.35rem;
+    line-height: 1.5rem;
+  }
+
+  .markdown-section h3 {
+    font-size: 1.25rem;
+    line-height: 1.40rem;
+  }
+
+  .markdown-section h4 {
+    font-size: 1.17rem;
+    line-height: 1.37rem;
+  }
+
+  .markdown-section h5 {
+    font-size: 1.1rem;
+    line-height: 1.4rem;
+  }
+
+  .markdown-section h6 {
+    font-size: 1rem;
+    line-height: 1.2rem;
+  }
+
+  .markdown-section blockquote h1 {
+    font-size: 1.3rem;
+    line-height: 1.5rem;
+  }
+
+  .markdown-section blockquote h2 {
+    font-size: 1.2rem;
+    line-height: 1.4rem;
+  }
+
+  .markdown-section blockquote h3 {
+    font-size: 1.15rem;
+    line-height: 1.4rem;
+  }
+
+  .markdown-section blockquote h4 {
+    font-size: 1.1rem;
+    line-height: 1.3rem;
+  }
+
+  .markdown-section blockquote h5 {
+    font-size: 1.05rem;
+    line-height: 1.3rem;
+  }
+
+  .markdown-section blockquote h6 {
+    font-size: 1rem;
+    line-height: 1.15rem;
+  }
+
+  .pagination-item-title {
+    font-size: 1.1em !important;
+  }
+
+  /* Give a navbar with 6 or more links room for its extra rows (no effect when mergeNavbar is true) */
+  :root:has(.app-nav > ul > li:nth-child(6)) {
+    --navbar-height: 6em;
+  }
+}
+
+/* Dark mode custom colours for use with Core Dark Theme (uncomment to use, and remove @media statement and matching closing bracket for dark mode only) */
+/*
+@media (prefers-color-scheme: dark) {
+  :root {
+
+    --theme-color: #1BA1EE !important;
+    --link-color: #1BA1EE !important;
+
+  }
+}
+*/
+
+/* CSS generated/assisted by Anthropic Claude AI */
+/* Sticky Previous/Next bar (sticky-pagination=true): fixed to the bottom on phones, as in Grav guides.
+   Not on guide home pages (section cards), phones turned sideways, or while the sidebar is open or typing */
+@media screen and (max-width: 768px) and (min-height: 500px) {
+  html.sticky-pagination:not(:has(.card-list-sections, .card-list-rows)) .docsify-pagination-container:has(.pagination-item) {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 20;
+    display: grid !important;
+    grid-template-columns: 1fr 1fr;
+    margin: 0 !important;
+    background: var(--color-bg, #fff);
+    border-top: 1px solid color-mix(in srgb, var(--color-mono-max) 15%, transparent) !important;
+    padding-bottom: env(safe-area-inset-bottom); /* iPhone home bar */
+  }
+
+  /* Previous always left, Next always right */
+  html.sticky-pagination:not(:has(.card-list-sections, .card-list-rows)) .docsify-pagination-container:has(.pagination-item) .pagination-item {
+    float: none !important;
+    width: auto !important;
+    min-width: 0;
+    margin: 0 !important;
+  }
+
+  html.sticky-pagination:not(:has(.card-list-sections, .card-list-rows)) .docsify-pagination-container:has(.pagination-item) .pagination-item--previous {
+    grid-column: 1;
+    border-right: 1px solid color-mix(in srgb, var(--color-mono-max) 15%, transparent);
+    text-align: left;
+  }
+
+  html.sticky-pagination:not(:has(.card-list-sections, .card-list-rows)) .docsify-pagination-container:has(.pagination-item) .pagination-item--next {
+    grid-column: 2;
+    text-align: right;
+  }
+
+  html.sticky-pagination:not(:has(.card-list-sections, .card-list-rows)) .docsify-pagination-container:has(.pagination-item) .pagination-item a {
+    display: block;
+    box-sizing: border-box;
+    min-height: 3.5rem;
+    padding: 0.5rem 1rem;
+  }
+
+  html.sticky-pagination:not(:has(.card-list-sections, .card-list-rows)) .docsify-pagination-container:has(.pagination-item) .pagination-item-label {
+    font-size: 0.75rem;
+  }
+
+  html.sticky-pagination:not(:has(.card-list-sections, .card-list-rows)) .docsify-pagination-container:has(.pagination-item) .pagination-item-title {
+    font-size: 1rem !important;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  /* room for the bar below the page (body padding doesn't reach the page area) */
+  html.sticky-pagination:not(:has(.card-list-sections, .card-list-rows)) .markdown-section:has(.pagination-item) {
+    padding-bottom: calc(2.25rem + 4.25rem + env(safe-area-inset-bottom));
+  }
+
+  /* keep focused links and jump targets above the bar */
+  html.sticky-pagination:not(:has(.card-list-sections, .card-list-rows)):has(.pagination-item) {
+    scroll-padding-bottom: calc(4.25rem + env(safe-area-inset-bottom));
+  }
+
+  html.sticky-pagination:not(:has(.card-list-sections, .card-list-rows)) body:has(aside.sidebar.show) .docsify-pagination-container,
+  html.sticky-pagination:not(:has(.card-list-sections, .card-list-rows)) body:has(input:not([type="checkbox"], [type="radio"], [type="button"], [type="submit"], [type="reset"]):focus, textarea:focus) .docsify-pagination-container {
+    display: none !important;
+  }
+}
